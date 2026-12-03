@@ -1,0 +1,1056 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "admin---system-users;search-user-by-existing-username",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Search user by existing username",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 64483000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1541000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "the user opens Admin > User Management > Users",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1121000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "the user searches for username \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 292000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the result list contains a user with username \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "admin---system-users;search-user-by-non-existing-username",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Search user by non-existing username",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5689000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1929000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "the user opens Admin > User Management > Users",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 607000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "the user searches for username \"zzzz_not_exist\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 420000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "the message \"No Records Found\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "admin---system-users;reset-search-filter",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Reset search filter",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3083000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1231000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "the user opens Admin > User Management > Users",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 611000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 19,
+            "name": "the user has searched for username \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 79000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "the user clicks the Reset button",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "the Username filter is cleared",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 17
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "admin---system-users",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Admin - System Users",
+    "tags": [],
+    "uri": "cypress/e2e/features/admin_users.feature"
+  },
+  {
+    "description": "  As a registered user\n  I want to log in to OrangeHRM\n  So that I can access the HR system",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 48120000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 6584000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "the user logs in with username \"Admin\" and password \"admin123\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 367000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the user is redirected to the Dashboard page",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;failed-login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "Failed login with invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 454000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2768000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user logs in with username \"Admin\" and password \"wrong123\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 397000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the error message \"Invalid credentials\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;failed-login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 22,
+        "name": "Failed login with invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 454000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2253000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user logs in with username \"unknown\" and password \"admin123\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 357000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the error message \"Invalid credentials\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;failed-login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 23,
+        "name": "Failed login with invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 659000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2239000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user logs in with username \"Admin\" and password \"ADMIN123\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 337000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the error message \"Invalid credentials\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;failed-login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 24,
+        "name": "Failed login with invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 405000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1155000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user logs in with username \"Admin\" and password \"\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the error message \"Required\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;failed-login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "Failed login with invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 389000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 610000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user logs in with username \"\" and password \"admin123\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 8000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the error message \"Required\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;failed-login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 26,
+        "name": "Failed login with invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 382000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 487000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user logs in with username \"\" and password \"\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the error message \"Required\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;username-is-case-insensitive",
+        "keyword": "Scenario",
+        "line": 29,
+        "name": "Username is case-insensitive",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 421000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2292000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "the user logs in with username \"admin\" and password \"admin123\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 389000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "the user is redirected to the Dashboard page",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@edge",
+            "line": 28
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [],
+    "uri": "cypress/e2e/features/login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "logout;successful-logout",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Successful logout",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 35362000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1747000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "the user clicks Logout from the profile menu",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 493000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "the user is redirected to the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "logout;cannot-access-dashboard-after-logout",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Cannot access Dashboard after logout",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3774000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2476000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 13,
+            "name": "the user has logged out",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2647000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "the user navigates directly to the Dashboard URL",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 706000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "the user is redirected to the login page",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 11
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "logout",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Logout",
+    "tags": [],
+    "uri": "cypress/e2e/features/logout.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "my-info;view-personal-details",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "View personal details",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 60787000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1285000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "the user opens the My Info menu",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 676000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "the Personal Details section is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 424000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "the First Name and Last Name fields are not empty",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "my-info;update-other-id-successfully",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Update Other Id successfully",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2951000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1475000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "the user opens the My Info menu",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1679000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "the user changes the Other Id to \"QA12345\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 78000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "the user saves the personal details",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 306000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "a success message is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "my-info;cannot-save-with-empty-first-name",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "Cannot save with empty First Name",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2578000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is logged in as \"Admin\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1131000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "the user opens the My Info menu",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1405000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "the user clears the First Name field",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 81000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "the user saves the personal details",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "the error message \"Required\" is displayed",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 18
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "my-info",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "My Info",
+    "tags": [],
+    "uri": "cypress/e2e/features/my_info.feature"
+  }
+]
